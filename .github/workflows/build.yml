@@ -24,7 +24,7 @@ jobs:
       - name: Unpack clearphone-android.zip
         run: |
           if [ -f "clearphone-android.zip" ]; then
-            sudo unzip -o clearphone-android.zip -d project
+            unzip -o clearphone-android.zip -d project
           else
             echo "ERROR: clearphone-android.zip not found in repo root!"
             exit 1
